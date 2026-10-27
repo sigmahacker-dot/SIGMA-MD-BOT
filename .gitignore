@@ -7,3 +7,15 @@ sticker
 database
 .DS_Store
 package-lock.json
+
+# SIGMA MD BOT private files
+SIGMA-MD-BOT/.env
+SIGMA-MD-BOT/**/.env
+SIGMA-MD-BOT/token.js
+SIGMA-MD-BOT/**/token.js
+SIGMA-MD-BOT/setting.json
+SIGMA-MD-BOT/**/setting.json
+SIGMA-MD-BOT/**/creds.json
+SIGMA-MD-BOT/node_modules/
+SIGMA-MD-BOT/database/
+SIGMA-MD-BOT/kingbadboitimewisher/pairing/
